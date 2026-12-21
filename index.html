@@ -1,51 +1,46 @@
 <!doctype html>
-<html lang="en">
+<html>
     <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Loom Bolometer</title>
-    <link rel="stylesheet" href="style.css">
+        <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+        <title>Flywheel Coil Gyroscope</title>
+        <link rel="stylesheet" href="style.css">
     </head>
     <body>
-        <main> 
+        <main>
             <header>
                 <div>
-                    <small>TAPESTRY LOFT ARCADE</small>
-                    <h1>LOOM <span>BOLOMETER</span></h1>
+                    <small>HYDROELECTRIC TURBINE PITS</small>
+                    <h1>FLYWHEEL <span>COIL GYROSCOPE</span></h1>
                 </div>
-                <button id="restart">↻ RESTART</button>
+                <button id="restartTop">↻ RESTART</button>
             </header>
             <section id="menu">
-                <p class="symbol">✳</p>
-                <small>AIM • REFLECT • REVEAL</small>
-                <h2>Find the heat<br><i>between the threads.</i>
-                </h2><p>Fire radiant sensor pulses into a dark weaving loft. Redirect them with angled bumpers to reveal hidden heat sources.</p>
-                <button id="play">START GAME</button>
+                <div class="icon">◉</div>
+                <small>PRECESS · STABILIZE · SURVIVE</small>
+                <h2>Hold the line<br><i>against the force.</i></h2>
+                <p>Use gyroscope precession to stabilize tilting turbine platforms. Resist external jolts and keep energy tokens from falling.</p>
+                <button class="primary" id="start">START LEVEL 1</button>
                 <button id="help">HOW TO PLAY</button>
-                <p id="helpText" hidden>Move with A/D or ←/→. Aim with your mouse or W/S. Click or press SPACE to fire. The warm-up Trial teaches the basic ricochet, then Levels 1–3 add the full course. Pulses must bounce off bumpers before reaching heat sources. Levels 2 and 3 have moving warp threads. Press R to restart.</p>
+                <p id="helpText" hidden>A/D or ←/→ apply torque. Hold left/right mouse button to control the gyro. SPACE triggers a backspin stabilizer burst. Keep platforms near level and secure all glowing tokens. Levels 2-4 add split lanes and stronger wind gusts. R restarts.</p>
             </section>
             <section id="game" hidden>
                 <div class="hud">
-                    <div>LEVEL <b id="lv">TRIAL</b>
-                    </div>
-                    <div>MAPPED <b id="mapped">0 / 2</b>
-                    </div>
-                    <div>SHOTS <b id="shots">0</b>
-                    </div>
-                    <div>POINTS <b id="points">0</b>
-                    </div>
-                    <div>STATUS <b id="status">SCANNING</b>
+                    <div>LEVEL<b id="level">01 / 04</b></div>
+                    <div>STABILITY<b id="stability">100%</b></div>
+                    <div>TOKENS<b id="tokens">0 / 1</b></div>
+                    <div>TIME<b id="time">0.0s</b></div>
+                    <div>GYRO<b id="gyro">READY</b>
                     </div>
                 </div>
-                <canvas id="c" width="960" height="600"></canvas>
-                <div class="keys">A/D MOVE · MOUSE AIM · CLICK/SPACE FIRE · R RESTART</div>
-                <div class="bottom"><button id="back">MAIN MENU
-                </button><button id="next" hidden>NEXT LEVEL →</button>
+                <canvas id="world" width="1000" height="610"></canvas>
+                <div class="helpbar">A/D OR ←/→ TORQUE · SPACE BACKSPIN · MOUSE HOLD · R RESTART</div>
+                <div class="bottom">
+                    <button id="menuBtn">MAIN MENU</button>
+                    <button class="primary" id="next" hidden>NEXT LEVEL →</button>
                 </div>
             </section>
-            <footer>LOOM LABS · FIELD INSTRUMENT 07</footer>
+            <footer>PELTON WORKS · GYRO CONTROL SYSTEM 02</footer>
         </main>
-            <script src="game.js">
-            </script>
+        <script src="game.js"></script>
     </body>
-</html>
+    </html>
